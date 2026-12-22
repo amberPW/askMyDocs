@@ -1,0 +1,13 @@
+# Direct dependencies pinned to the versions used for the passing test run.
+fastapi==0.168.4
+uvicorn[standard]==0.58.0
+SQLAlchemy[asyncio]==2.1.10
+asyncpg==0.32.0
+pgvector==0.5.1
+pydantic-settings==2.16.4
+python-multipart==0.0.37
+httpx==0.29.0
+pypdf==6.21.4
+python-docx==1.2.0
+beautifulsoup4==4.15.0
+charset-normalizer==3.5.3
